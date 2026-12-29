@@ -1,0 +1,7 @@
+[package]
+name = "github.com/hasirciogluhq/xl-charset"
+description = "Decodes windows-1254, iso-8859-9, windows-1252 and iso-8859-1 text to UTF-8"
+license = "Apache-2.0"
+root = "src"
+
+[dependencies]
